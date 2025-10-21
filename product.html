@@ -1,0 +1,51 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oro 1979 — AURELUX</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="logo"></span> AURELUX</a>
+      <nav class="nav">
+        <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mnav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+  </header>
+
+  <main class="section">
+    <div class="container grid-2">
+      <div class="card"><img src="assets/img/product1.svg" alt="Product"></div>
+      <div class="card">
+        <h1 class="display" style="font-size:clamp(1.8rem,3vw,2.4rem)">Oro 1979</h1>
+        <p class="lead">Amber woods, bergamot, and smoked vanilla. A modern, warm signature.</p>
+        <div class="price" style="font-size:1.3rem;margin:8px 0">$68</div>
+        <!-- Stripe Checkout placeholder -->
+        <a class="cta" href="#" onclick="alert('Connect Stripe or Gumroad/Payhip link here');return false;">Buy with Stripe</a>
+        <hr style="border:none;height:1px;background:linear-gradient(90deg,var(--gold2),transparent);margin:18px 0">
+        <p class="lead">Notes</p>
+        <ul>
+          <li>Top: Bergamot, cardamom</li>
+          <li>Heart: Orris, cedar</li>
+          <li>Base: Amber, smoked vanilla</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div>© <span id="y"></span> AURELUX</div>
+      <div class="badge">Free returns within 30 days</div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

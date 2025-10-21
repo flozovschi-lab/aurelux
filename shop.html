@@ -1,0 +1,54 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop — AURELUX</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="logo"></span> AURELUX</a>
+      <nav class="nav">
+        <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mnav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="display" style="font-size:clamp(1.8rem,3vw,2.6rem)">Collection</h1>
+      <div class="grid-3" style="margin-top:16px">
+        <article class="card product">
+          <img src="assets/img/product1.svg" alt="Product">
+          <div class="meta"><strong>Oro 1979</strong><div class="price">$68</div></div>
+          <a class="btn gold" href="product.html">View</a>
+        </article>
+        <article class="card product">
+          <img src="assets/img/product2.svg" alt="Product">
+          <div class="meta"><strong>Nocturne</strong><div class="price">$72</div></div>
+          <a class="btn gold" href="product.html">View</a>
+        </article>
+        <article class="card product">
+          <img src="assets/img/product3.svg" alt="Product">
+          <div class="meta"><strong>Éclat</strong><div class="price">$74</div></div>
+          <a class="btn gold" href="product.html">View</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div>© <span id="y"></span> AURELUX</div>
+      <div class="badge">Cruelty‑free • Long‑lasting • Unisex</div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

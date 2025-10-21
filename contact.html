@@ -1,0 +1,50 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — AURELUX</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="logo"></span> AURELUX</a>
+      <nav class="nav">
+        <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mnav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+  </header>
+
+  <main class="section">
+    <div class="container grid-2">
+      <div class="card">
+        <h1 class="display" style="font-size:clamp(1.8rem,3vw,2.4rem)">Contact</h1>
+        <p class="lead">For wholesale or support, email us or use the form.</p>
+        <p class="lead">Email: hello@aurelux.example</p>
+      </div>
+      <div class="card">
+        <form onsubmit="alert('Hook this up to Formspree, Typeform, or your backend');return false;">
+          <label>Name</label><input class="btn" style="width:100%;background:#0d1017;border:1px solid var(--line);padding:12px;border-radius:12px;color:#e9ecf3">
+          <label style="display:block;margin-top:10px">Email</label><input class="btn" type="email" style="width:100%;background:#0d1017;border:1px solid var(--line);padding:12px;border-radius:12px;color:#e9ecf3">
+          <label style="display:block;margin-top:10px">Message</label><textarea class="btn" style="width:100%;height:120px;background:#0d1017;border:1px solid var(--line);padding:12px;border-radius:12px;color:#e9ecf3"></textarea>
+          <div style="height:12px"></div>
+          <button class="cta" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div>© <span id="y"></span> AURELUX</div>
+      <div class="badge">We reply within 24h</div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

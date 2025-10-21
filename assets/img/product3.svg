@@ -1,0 +1,7 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#141826"/><stop offset="1" stop-color="#0d1017"/></linearGradient></defs>
+  <rect width="700" height="500" fill="url(#bg)"/>
+  <g fill="#f4e3b0" opacity=".18"><circle cx="160" cy="120" r="70"/><circle cx="520" cy="220" r="110"/></g>
+  <rect x="120" y="170" width="460" height="180" rx="22" fill="#0b0d14" stroke="#2a2f3f"/>
+</svg>
